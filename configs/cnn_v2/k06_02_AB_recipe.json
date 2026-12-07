@@ -1,0 +1,36 @@
+{
+  "protocol": {
+    "description": "A+B: AdamW (lr 3e-4, wd 0.05), 1-epoch warmup + cosine to 10%, label smoothing 0.1, Dropout3d 0.2, grad clip 1, 20 fixed epochs, SWA over epochs 11-20.",
+    "cumulative": true,
+    "selection": "fixed before running; no checkpoint or epoch selection; report every configuration"
+  },
+  "arguments": {
+    "beta_index_csv": "data/derived/merged/k06_seed42/beta_index.csv",
+    "models_root": "data/derived/merged/k06_seed42/models",
+    "brain_mask_root": "data/derived/cache/masks",
+    "fold_assignments": "configs/decoding/fold_assignments_k06.json",
+    "expected_samples": 1147,
+    "cache": "ram",
+    "cache_dtype": "float32",
+    "num_workers": 0,
+    "seed": 42,
+    "device": "auto",
+    "save_root": "outputs/cnn_v2/runs",
+    "readout": "conv1x1",
+    "readout_channels": 4,
+    "fc_dropout": 0.5,
+    "optimizer": "adamw",
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "schedule": "cosine",
+    "warmup_epochs": 1,
+    "min_lr_ratio": 0.1,
+    "epochs": 20,
+    "label_smoothing": 0.1,
+    "spatial_dropout": 0.2,
+    "grad_clip": 1.0,
+    "weight_average": "swa",
+    "swa_start_epoch": 11,
+    "run_name": "k06_02_AB_recipe"
+  }
+}

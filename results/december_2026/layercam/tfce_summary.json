@@ -1,0 +1,32 @@
+{
+ "permutations": 5000,
+ "seed": 42,
+ "mask_voxels": 222479,
+ "fsl_version": "6.0.7.24",
+ "rating_1": {
+  "command": "$FSLDIR/bin/randomise -i outputs/cnn_v2/pipeline_05/layercam_k06/rating_1_subject_4d.nii.gz -o outputs/cnn_v2/pipeline_05/layercam_k06_tfce_20261128/rating_1_randomise -1 -m outputs/cnn_v2/pipeline_05/layercam_k06/common_brain_mask.nii.gz -n 5000 -T -R --seed=42",
+  "participants": 27,
+  "significant_voxels": 222479,
+  "fraction_of_mask": 1.0,
+  "min_corrp": 0.9994000196456909,
+  "masked_t_min": 4.340542316436768,
+  "masked_t_max": 38.42167282104492,
+  "top20_threshold": 15.095081329345705,
+  "top20_voxels": 44496,
+  "randomise_t_vs_subject_t_map_r": 0.999224852548653,
+  "randomise_t_vs_subject_t_map_max_abs_diff": 2.4879435300827026
+ },
+ "rating_4": {
+  "command": "$FSLDIR/bin/randomise -i outputs/cnn_v2/pipeline_05/layercam_k06/rating_4_subject_4d.nii.gz -o outputs/cnn_v2/pipeline_05/layercam_k06_tfce_20261128/rating_4_randomise -1 -m outputs/cnn_v2/pipeline_05/layercam_k06/common_brain_mask.nii.gz -n 5000 -T -R --seed=42",
+  "participants": 28,
+  "significant_voxels": 222479,
+  "fraction_of_mask": 1.0,
+  "min_corrp": 0.9987999796867371,
+  "masked_t_min": 3.699889659881592,
+  "masked_t_max": 31.51085662841797,
+  "top20_threshold": 15.152918434143068,
+  "top20_voxels": 44496,
+  "randomise_t_vs_subject_t_map_r": 0.9995243572968967,
+  "randomise_t_vs_subject_t_map_max_abs_diff": 1.364978700876236
+ }
+}

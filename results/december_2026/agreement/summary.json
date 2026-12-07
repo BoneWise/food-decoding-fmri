@@ -1,0 +1,107 @@
+{
+ "n_rois": 112,
+ "spearman_rho": 0.3484812245874193,
+ "spearman_p": 0.00016631912868069027,
+ "shared_top20": 8,
+ "svm_only": 12,
+ "cnn_only": 12,
+ "hypergeom_p": 0.00861696100466616,
+ "expected_shared": 3.5714285714285716,
+ "svm_top20_threshold": 1.0109788565322797,
+ "cam_top20_threshold": 1.167851680565977,
+ "svm_21st": 0.9984822962325894,
+ "cam_21st": 1.1324515534946489,
+ "absz_range": [
+  0.29604672279138294,
+  2.1694145960043776
+ ],
+ "lc_range": [
+  0.4991663633020459,
+  1.6550213175731452
+ ],
+ "categories": {
+  "both": [
+   "Left Cingulate Gyrus, anterior division",
+   "Left Cingulate Gyrus, posterior division",
+   "Left Inferior Frontal Gyrus, pars opercularis",
+   "Left Paracingulate Gyrus",
+   "Left Precuneous Cortex",
+   "Right Cingulate Gyrus, posterior division",
+   "Right Paracingulate Gyrus",
+   "Right Precuneous Cortex"
+  ],
+  "svm": [
+   "Left Central Opercular Cortex",
+   "Left Frontal Medial Cortex",
+   "Left Left Hippocampus",
+   "Left Lingual Gyrus",
+   "Left Occipital Fusiform Gyrus",
+   "Left Parahippocampal Gyrus, posterior division",
+   "Right Central Opercular Cortex",
+   "Right Inferior Frontal Gyrus, pars opercularis",
+   "Right Inferior Frontal Gyrus, pars triangularis",
+   "Right Occipital Pole",
+   "Right Parahippocampal Gyrus, posterior division",
+   "Right Parietal Operculum Cortex"
+  ],
+  "cnn": [
+   "Left Frontal Operculum Cortex",
+   "Left Frontal Pole",
+   "Left Inferior Frontal Gyrus, pars triangularis",
+   "Left Left Accumbens",
+   "Left Left Caudate",
+   "Right Cingulate Gyrus, anterior division",
+   "Right Cuneal Cortex",
+   "Right Frontal Pole",
+   "Right Right Accumbens",
+   "Right Right Caudate",
+   "Right Right Pallidum",
+   "Right Right Putamen"
+  ]
+ },
+ "subcortical": {
+  "both": [],
+  "svm": [
+   "Left Left Hippocampus"
+  ],
+  "cnn": [
+   "Left Left Accumbens",
+   "Left Left Caudate",
+   "Right Right Accumbens",
+   "Right Right Caudate",
+   "Right Right Pallidum",
+   "Right Right Putamen"
+  ]
+ },
+ "sources": {
+  "svm": "outputs/svm-forward-participant-20261118/results/regions_match_k6_testset.csv",
+  "layercam": "outputs/cnn_v2/pipeline_05/agreement/roi_comparison.csv"
+ },
+ "vertices_per_cortical_roi": {
+  "Left Frontal Pole": 2030,
+  "Left Inferior Frontal Gyrus, pars triangularis": 283,
+  "Left Inferior Frontal Gyrus, pars opercularis": 302,
+  "Left Frontal Medial Cortex": 221,
+  "Left Paracingulate Gyrus": 660,
+  "Left Cingulate Gyrus, anterior division": 746,
+  "Left Cingulate Gyrus, posterior division": 1100,
+  "Left Precuneous Cortex": 1317,
+  "Left Parahippocampal Gyrus, posterior division": 314,
+  "Left Lingual Gyrus": 656,
+  "Left Occipital Fusiform Gyrus": 373,
+  "Left Frontal Operculum Cortex": 231,
+  "Left Central Opercular Cortex": 608,
+  "Right Frontal Pole": 2217,
+  "Right Inferior Frontal Gyrus, pars triangularis": 259,
+  "Right Inferior Frontal Gyrus, pars opercularis": 306,
+  "Right Paracingulate Gyrus": 579,
+  "Right Cingulate Gyrus, anterior division": 851,
+  "Right Cingulate Gyrus, posterior division": 1218,
+  "Right Precuneous Cortex": 1280,
+  "Right Cuneal Cortex": 230,
+  "Right Parahippocampal Gyrus, posterior division": 278,
+  "Right Central Opercular Cortex": 498,
+  "Right Parietal Operculum Cortex": 515,
+  "Right Occipital Pole": 685
+ }
+}

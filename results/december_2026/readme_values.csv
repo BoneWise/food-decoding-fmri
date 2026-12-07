@@ -1,0 +1,38 @@
+value_as_written,meaning,repo_file,selector
+30,"Participants in decoding, held out across the ten folds (training dataset; summary and Table 1)",results/december_2026/table1/primary_metrics.csv,column n (identical in all rows)
+52,Participants in the independent dataset (summary and Table 1),results/december_2026/zero_shot/four_tests_holm.csv,column n (identical in all four rows)
+63.8%,"Highest SVM balanced accuracy, training dataset (summary)",results/december_2026/table1/primary_metrics.csv,"max ba_percent over model=svm, cohort=primary: k=3 (63.804)"
+59.9%,"Highest CNN balanced accuracy, training dataset (summary)",results/december_2026/table1/primary_metrics.csv,"max ba_percent over model=05_cnn, cohort=primary: k=3 (59.868)"
+"3,426/3,612","Table 1, training dataset, k=1: low/high inputs",results/december_2026/table1/participant_metrics.csv,"sum of low / sum of high over rows k=1, cohort=primary, model=05_cnn (same for model=svm)"
+"7,038","Table 1, training dataset, k=1: inputs",results/december_2026/table1/primary_metrics.csv,"k=1, cohort=primary: inputs"
+54.94 ± 7.28,"Table 1, training dataset, k=1: CNN BA (%) mean ± SD",results/december_2026/table1/primary_metrics.csv,"k=1, cohort=primary, model=05_cnn: ba_percent ± sd_pp (54.9404 ± 7.2761)"
+57.87 ± 5.96,"Table 1, training dataset, k=1: SVM BA (%) mean ± SD",results/december_2026/table1/primary_metrics.csv,"k=1, cohort=primary, model=svm: ba_percent ± sd_pp (57.8737 ± 5.9556)"
+"1,133/1,193","Table 1, training dataset, k=3: low/high inputs",results/december_2026/table1/participant_metrics.csv,"sum of low / sum of high over rows k=3, cohort=primary, model=05_cnn (same for model=svm)"
+"2,326","Table 1, training dataset, k=3: inputs",results/december_2026/table1/primary_metrics.csv,"k=3, cohort=primary: inputs"
+59.87 ± 11.26,"Table 1, training dataset, k=3: CNN BA (%) mean ± SD",results/december_2026/table1/primary_metrics.csv,"k=3, cohort=primary, model=05_cnn: ba_percent ± sd_pp (59.8683 ± 11.2572)"
+63.80 ± 10.33,"Table 1, training dataset, k=3: SVM BA (%) mean ± SD",results/december_2026/table1/primary_metrics.csv,"k=3, cohort=primary, model=svm: ba_percent ± sd_pp (63.8040 ± 10.3285)"
+559/588,"Table 1, training dataset, k=6: low/high inputs",results/december_2026/table1/participant_metrics.csv,"sum of low / sum of high over rows k=6, cohort=primary, model=05_cnn (same for model=svm)"
+"1,147","Table 1, training dataset, k=6: inputs",results/december_2026/table1/primary_metrics.csv,"k=6, cohort=primary: inputs"
+59.58 ± 15.36,"Table 1, training dataset, k=6: CNN BA (%) mean ± SD",results/december_2026/table1/primary_metrics.csv,"k=6, cohort=primary, model=05_cnn: ba_percent ± sd_pp (59.5773 ± 15.3571)"
+63.33 ± 15.76,"Table 1, training dataset, k=6: SVM BA (%) mean ± SD",results/december_2026/table1/primary_metrics.csv,"k=6, cohort=primary, model=svm: ba_percent ± sd_pp (63.3262 ± 15.7584)"
+"1,440/1,437","Table 1, independent dataset, k=1 and k=6: low/high single trials (same trials in both rows)",results/december_2026/zero_shot/endpoint_counts.csv,sum of low / sum of high over the 52 rows
+"2,877","Table 1, independent dataset, k=1 and k=6: inputs",results/december_2026/zero_shot/endpoint_counts.csv,sum of low + high over the 52 rows
+55.27 ± 8.84,"Table 1, independent dataset, k=1: CNN BA (%) mean ± SD",results/december_2026/zero_shot/four_tests_holm.csv,model=cnn_k1: 100 x ba_mean ± 100 x ba_sd (0.552697 ± 0.088395)
+53.33 ± 7.56,"Table 1, independent dataset, k=1: SVM BA (%) mean ± SD",results/december_2026/zero_shot/four_tests_holm.csv,model=svm_k1: 100 x ba_mean ± 100 x ba_sd (0.533325 ± 0.075555)
+54.58 ± 7.88,"Table 1, independent dataset, k=6: CNN BA (%) mean ± SD",results/december_2026/zero_shot/four_tests_holm.csv,model=cnn_k6: 100 x ba_mean ± 100 x ba_sd (0.545846 ± 0.078838)
+54.94 ± 7.34,"Table 1, independent dataset, k=6: SVM BA (%) mean ± SD",results/december_2026/zero_shot/four_tests_holm.csv,model=svm_k6_s42: 100 x ba_mean ± 100 x ba_sd (0.549435 ± 0.073362)
+53.33%–55.27%,Finding 1: range of independent-dataset BA over the four decoders,results/december_2026/zero_shot/four_tests_holm.csv,"min and max of 100 x ba_mean over the four rows (svm_k1, cnn_k1)"
+Holm p ≤ .003,Finding 1: largest Holm-corrected p over the four independent-dataset tests,results/december_2026/zero_shot/four_tests_holm.csv,max of holm_4_p over the four rows: svm_k1 (0.00250); reported as in the manuscript
+112,Finding 3: Harvard-Oxford regions compared,results/december_2026/agreement/regions_participant_x_05.csv,number of rows (also agreement/summary.json n_rois)
+8,Finding 3: regions in the top 20 of both methods,results/december_2026/agreement/regions_participant_x_05.csv,rows with category = both (also agreement/summary.json shared_top20)
+20,Finding 3: size of each method's top set,results/december_2026/agreement/regions_participant_x_05.csv,"rows with category in {both, svm} = 20 and in {both, cnn} = 20; equivalently rank_svm <= 20 and rank_cam <= 20"
+3.6,Finding 3: shared regions expected by chance,results/december_2026/agreement/regions_participant_x_05.csv,20 x 20 / number of rows = 3.5714 (also agreement/summary.json expected_shared)
+"k = 1, 3, 6",Design: averaging levels of the CNN/SVM comparison (Table 1 rows; also in text),results/december_2026/table1/primary_metrics.csv,distinct values of column k
+seed-42 / seed 42,Design: grouping seed of the Table 1 inputs (Table 1 note) and of the independent-dataset SVM at k = 6,results/december_2026/zero_shot/four_tests_holm.csv,model name svm_k6_s42; the Table 1 grouping seed is stated in the manuscript Methods and Table 1 caption
+ten-fold,Design: participant-held-out cross-validation folds (Table 1 note),configs/decoding/fold_assignments_k06.json,num_folds = 10 (design constant; not a results/december_2026 value)
+1 versus 4,"Design: rating endpoints decoded (low = rating 1, high = rating 4; Limitations)",results/december_2026/README.md,Conventions paragraph (design constant; not a results/december_2026 value)
+"k = 1–6, five groupings","Design: SVM averaging-granularity analysis (pipeline step 3; October preprint analysis, unchanged)",results/reference/granularity/svm_k_by_seed.csv,k = 2..6 with seeds 42-46 (five groupings); k = 1 has no grouping
+four,Finding 1: number of decoders tested on the independent dataset,results/december_2026/zero_shot/four_tests_holm.csv,number of rows
+P = .009,Finding 3: one-sided hypergeometric P of the 8 shared top-20 regions,results/december_2026/agreement/regions_participant_x_05.csv,"hypergeom.sf(8 - 1, 112, 20, 20) from the rows with category = both = 0.00862 (also agreement/summary.json hypergeom_p); reported as in the manuscript"
+42–44,Reproduce: stage G seeds that completed and are reported,results/december_2026/cnn_configurations/k06_configuration_report.json,"entries k06_07_full_G_tta_seed42, _seed43, _seed44 and the ensemble G_3seeds_42-44 (JSON)"
+42–46,Reproduce: stage G seeds planned before running,configs/cnn_v2/k06_07_full_G_tta.json,protocol.description 'run with seeds 42-46' (design constant; not a results/december_2026 value)

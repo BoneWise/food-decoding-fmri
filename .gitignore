@@ -5,6 +5,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/README.zh-CN.md
 !/LICENSE
 !/CITATION.cff
 !/Makefile
@@ -23,21 +24,30 @@
 
 /paper/*
 !/paper/main.pdf
-!/paper/whole_brain_food_value_draft_2026-11-15.pdf
+!/paper/whole_brain_food_value_draft_2026-12-01.pdf
 /preprocessing/*
 !/preprocessing/run_minimal_lsa.m
 !/preprocessing/run_rating14_sessionwise_glm.m
 /scripts/*
 !/scripts/reproduce_results.py
 !/scripts/validate_reference.py
+!/scripts/_cnn_v2_common.sh
+!/scripts/run_cnn_v2_k03_k01_05.sh
+!/scripts/run_cnn_v2_k06_ablation.sh
+!/scripts/run_cnn_v2_k06_G.sh
+!/scripts/run_cnn_v2_k06_overnight.sh
+!/scripts/smoke_cnn_v2.sh
 /docs/*
 !/docs/data.md
 !/docs/analysis-entrypoints.md
 !/docs/results.md
+!/docs/december-2026-update.md
+!/docs/december-2026-provenance.csv
 /data/*
 !/data/README.md
 /results/*
 !/results/reference/
+!/results/december_2026/
 /results/reference/background/
 /results/reference/*/archived/
 

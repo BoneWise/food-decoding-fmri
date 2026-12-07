@@ -9,4 +9,5 @@
 *.nii.gz binary
 # Preserve frozen evidence and source hashes byte for byte on every platform.
 results/reference/** -text
+results/december_2026/** -text
 configs/decoding/fold_assignments*.json -text

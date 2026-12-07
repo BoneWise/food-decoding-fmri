@@ -1,0 +1,24 @@
+{
+  "protocol": {
+    "description": "A: 1x1x1 conv to 4 channels + single linear readout (34,633 parameters instead of 1,839,329).",
+    "cumulative": true,
+    "selection": "fixed before running; no checkpoint or epoch selection; report every configuration"
+  },
+  "arguments": {
+    "beta_index_csv": "data/derived/merged/k06_seed42/beta_index.csv",
+    "models_root": "data/derived/merged/k06_seed42/models",
+    "brain_mask_root": "data/derived/cache/masks",
+    "fold_assignments": "configs/decoding/fold_assignments_k06.json",
+    "expected_samples": 1147,
+    "cache": "ram",
+    "cache_dtype": "float32",
+    "num_workers": 0,
+    "seed": 42,
+    "device": "auto",
+    "save_root": "outputs/cnn_v2/runs",
+    "readout": "conv1x1",
+    "readout_channels": 4,
+    "fc_dropout": 0.5,
+    "run_name": "k06_01_A_readout"
+  }
+}

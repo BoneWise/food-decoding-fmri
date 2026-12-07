@@ -1,0 +1,10 @@
+{
+  "seed": 20261020,
+  "n_flip": 100000,
+  "n_boot": 100000,
+  "n_low": 27,
+  "n_high": 28,
+  "n_both": 25,
+  "roi_validation_max_abs_diff": 0.00029943009350385673,
+  "atlas_root": "outputs/svm-forward-participant-20261118/inputs/fsl_atlases"
+}

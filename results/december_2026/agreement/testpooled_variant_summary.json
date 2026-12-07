@@ -1,0 +1,507 @@
+{
+  "definition": "SVM k = 6 (fixed k = 1 participant partition, groupings 42-46); Haufe forward pattern on the test inputs of the 30 held-out participants pooled, each input scored by the fold that held its participant out; per grouping z-scored, averaged, z-scored (as a23). ROI procedure identical to a23 (FSL Harvard-Oxford maxprob thr25 2 mm, 112 ROIs).",
+  "n_rois": 112,
+  "spearman_magnitude": 0.30344756893429464,
+  "top20_overlap": 4,
+  "top20_chance": 3.5714285714285716,
+  "top20_overlap_p_hypergeom": 0.4997891217183256,
+  "n_forward_only": 16,
+  "n_layercam_only": 16,
+  "whole_brain_mean_absz": 0.6485278753382155,
+  "median_absz": 0.6591203536956332,
+  "median_cam": 0.9497800298818735,
+  "shared": [
+    [
+      "Left Cingulate Gyrus, posterior division",
+      12,
+      1
+    ],
+    [
+      "Right Cingulate Gyrus, posterior division",
+      19,
+      3
+    ],
+    [
+      "Left Precuneous Cortex",
+      18,
+      5
+    ],
+    [
+      "Right Cuneal Cortex",
+      7,
+      19
+    ]
+  ],
+  "forward_only": [
+    [
+      "Left Occipital Fusiform Gyrus",
+      1,
+      -0.173
+    ],
+    [
+      "Right Occipital Fusiform Gyrus",
+      2,
+      -1.052
+    ],
+    [
+      "Right Occipital Pole",
+      3,
+      -0.192
+    ],
+    [
+      "Right Supracalcarine Cortex",
+      4,
+      -1.395
+    ],
+    [
+      "Left Occipital Pole",
+      5,
+      -0.184
+    ],
+    [
+      "Left Intracalcarine Cortex",
+      6,
+      -1.092
+    ],
+    [
+      "Right Intracalcarine Cortex",
+      8,
+      -0.344
+    ],
+    [
+      "Left Temporal Occipital Fusiform Cortex",
+      9,
+      -0.579
+    ],
+    [
+      "Left Supracalcarine Cortex",
+      10,
+      -0.957
+    ],
+    [
+      "Right Parahippocampal Gyrus, posterior division",
+      11,
+      1.191
+    ],
+    [
+      "Right Lingual Gyrus",
+      13,
+      -0.394
+    ],
+    [
+      "Right Lateral Occipital Cortex, inferior division",
+      14,
+      -0.806
+    ],
+    [
+      "Right Temporal Occipital Fusiform Cortex",
+      15,
+      -0.718
+    ],
+    [
+      "Left Cuneal Cortex",
+      16,
+      -0.892
+    ],
+    [
+      "Left Lingual Gyrus",
+      17,
+      -0.177
+    ],
+    [
+      "Left Lateral Occipital Cortex, inferior division",
+      20,
+      -0.603
+    ]
+  ],
+  "layercam_only": [
+    [
+      "Left Inferior Frontal Gyrus, pars triangularis",
+      2
+    ],
+    [
+      "Right Precuneous Cortex",
+      4
+    ],
+    [
+      "Left Paracingulate Gyrus",
+      6
+    ],
+    [
+      "Right Paracingulate Gyrus",
+      7
+    ],
+    [
+      "Right Right Accumbens",
+      8
+    ],
+    [
+      "Left Inferior Frontal Gyrus, pars opercularis",
+      9
+    ],
+    [
+      "Left Cingulate Gyrus, anterior division",
+      10
+    ],
+    [
+      "Right Cingulate Gyrus, anterior division",
+      11
+    ],
+    [
+      "Right Right Caudate",
+      12
+    ],
+    [
+      "Left Left Accumbens",
+      13
+    ],
+    [
+      "Right Frontal Pole",
+      14
+    ],
+    [
+      "Left Frontal Operculum Cortex",
+      15
+    ],
+    [
+      "Left Left Caudate",
+      16
+    ],
+    [
+      "Right Right Putamen",
+      17
+    ],
+    [
+      "Right Right Pallidum",
+      18
+    ],
+    [
+      "Left Frontal Pole",
+      20
+    ]
+  ],
+  "shared_set_same_as_paper": false,
+  "spearman_roi_ranking_vs_paper": 0.8604230020159225,
+  "most_positive_z": [
+    [
+      "Left Cingulate Gyrus, posterior division",
+      1.305
+    ],
+    [
+      "Right Parahippocampal Gyrus, posterior division",
+      1.191
+    ],
+    [
+      "Left Precuneous Cortex",
+      1.046
+    ],
+    [
+      "Right Cingulate Gyrus, posterior division",
+      0.915
+    ],
+    [
+      "Right Parietal Operculum Cortex",
+      0.901
+    ],
+    [
+      "Left Cingulate Gyrus, anterior division",
+      0.883
+    ],
+    [
+      "Left Paracingulate Gyrus",
+      0.698
+    ],
+    [
+      "Right Central Opercular Cortex",
+      0.693
+    ],
+    [
+      "Right Precuneous Cortex",
+      0.676
+    ],
+    [
+      "Left Frontal Medial Cortex",
+      0.655
+    ],
+    [
+      "Left Left Thalamus",
+      0.648
+    ],
+    [
+      "Left Central Opercular Cortex",
+      0.644
+    ]
+  ],
+  "most_negative_z": [
+    [
+      "Right Supracalcarine Cortex",
+      -1.395
+    ],
+    [
+      "Right Cuneal Cortex",
+      -1.309
+    ],
+    [
+      "Left Intracalcarine Cortex",
+      -1.092
+    ],
+    [
+      "Right Occipital Fusiform Gyrus",
+      -1.052
+    ],
+    [
+      "Left Supracalcarine Cortex",
+      -0.957
+    ],
+    [
+      "Left Cuneal Cortex",
+      -0.892
+    ],
+    [
+      "Right Lateral Occipital Cortex, inferior division",
+      -0.806
+    ],
+    [
+      "Right Temporal Occipital Fusiform Cortex",
+      -0.718
+    ],
+    [
+      "Left Lateral Occipital Cortex, inferior division",
+      -0.603
+    ],
+    [
+      "Left Inferior Frontal Gyrus, pars triangularis",
+      -0.586
+    ],
+    [
+      "Left Temporal Occipital Fusiform Cortex",
+      -0.579
+    ],
+    [
+      "Right Inferior Frontal Gyrus, pars opercularis",
+      -0.522
+    ]
+  ],
+  "named_regions": {
+    "Right Parahippocampal Gyrus, posterior division": {
+      "rank_svm": 11,
+      "rank_cam": 30,
+      "z": 1.191,
+      "above_median_both": true,
+      "paper_rank_svm": 15,
+      "paper_z": 0.905
+    },
+    "Left Precuneous Cortex": {
+      "rank_svm": 18,
+      "rank_cam": 5,
+      "z": 1.046,
+      "above_median_both": true,
+      "paper_rank_svm": 20,
+      "paper_z": 0.59
+    },
+    "Right Precuneous Cortex": {
+      "rank_svm": 23,
+      "rank_cam": 4,
+      "z": 0.676,
+      "above_median_both": true,
+      "paper_rank_svm": 27,
+      "paper_z": 0.365
+    },
+    "Left Cingulate Gyrus, posterior division": {
+      "rank_svm": 12,
+      "rank_cam": 1,
+      "z": 1.305,
+      "above_median_both": true,
+      "paper_rank_svm": 19,
+      "paper_z": 0.9
+    },
+    "Right Cingulate Gyrus, posterior division": {
+      "rank_svm": 19,
+      "rank_cam": 3,
+      "z": 0.915,
+      "above_median_both": true,
+      "paper_rank_svm": 23,
+      "paper_z": 0.637
+    },
+    "Left Left Accumbens": {
+      "rank_svm": 60,
+      "rank_cam": 13,
+      "z": 0.517,
+      "above_median_both": false,
+      "paper_rank_svm": 34,
+      "paper_z": 0.588
+    },
+    "Right Right Accumbens": {
+      "rank_svm": 41,
+      "rank_cam": 8,
+      "z": 0.638,
+      "above_median_both": true,
+      "paper_rank_svm": 28,
+      "paper_z": 0.496
+    },
+    "Left Left Thalamus": {
+      "rank_svm": 32,
+      "rank_cam": 43,
+      "z": 0.648,
+      "above_median_both": true,
+      "paper_rank_svm": 29,
+      "paper_z": 0.445
+    },
+    "Right Right Thalamus": {
+      "rank_svm": 45,
+      "rank_cam": 29,
+      "z": 0.531,
+      "above_median_both": true,
+      "paper_rank_svm": 43,
+      "paper_z": 0.373
+    },
+    "Left Left Caudate": {
+      "rank_svm": 52,
+      "rank_cam": 16,
+      "z": 0.572,
+      "above_median_both": true,
+      "paper_rank_svm": 39,
+      "paper_z": 0.546
+    },
+    "Right Right Caudate": {
+      "rank_svm": 62,
+      "rank_cam": 12,
+      "z": 0.563,
+      "above_median_both": false,
+      "paper_rank_svm": 52,
+      "paper_z": 0.484
+    },
+    "Right Right Pallidum": {
+      "rank_svm": 106,
+      "rank_cam": 18,
+      "z": -0.008,
+      "above_median_both": false,
+      "paper_rank_svm": 76,
+      "paper_z": -0.027
+    },
+    "Right Right Putamen": {
+      "rank_svm": 82,
+      "rank_cam": 17,
+      "z": 0.366,
+      "above_median_both": false,
+      "paper_rank_svm": 68,
+      "paper_z": 0.37
+    },
+    "Right Insular Cortex": {
+      "rank_svm": 44,
+      "rank_cam": 31,
+      "z": 0.521,
+      "above_median_both": true,
+      "paper_rank_svm": 65,
+      "paper_z": 0.159
+    },
+    "Left Cingulate Gyrus, anterior division": {
+      "rank_svm": 22,
+      "rank_cam": 10,
+      "z": 0.883,
+      "above_median_both": true,
+      "paper_rank_svm": 35,
+      "paper_z": 0.517
+    },
+    "Left Frontal Medial Cortex": {
+      "rank_svm": 27,
+      "rank_cam": 55,
+      "z": 0.655,
+      "above_median_both": true,
+      "paper_rank_svm": 67,
+      "paper_z": 0.341
+    },
+    "Right Frontal Medial Cortex": {
+      "rank_svm": 76,
+      "rank_cam": 60,
+      "z": 0.289,
+      "above_median_both": false,
+      "paper_rank_svm": 102,
+      "paper_z": 0.118
+    },
+    "Left Paracingulate Gyrus": {
+      "rank_svm": 26,
+      "rank_cam": 6,
+      "z": 0.698,
+      "above_median_both": true,
+      "paper_rank_svm": 42,
+      "paper_z": 0.373
+    },
+    "Right Paracingulate Gyrus": {
+      "rank_svm": 28,
+      "rank_cam": 7,
+      "z": 0.461,
+      "above_median_both": true,
+      "paper_rank_svm": 44,
+      "paper_z": 0.193
+    }
+  },
+  "between_participant_share_of_norm_by_grouping": [
+    0.636,
+    0.63,
+    0.604,
+    0.607,
+    0.639
+  ],
+  "components": {
+    "within_only": {
+      "spearman": 0.33062835275224656,
+      "shared": 7
+    },
+    "between_only": {
+      "spearman": 0.047169166638193184,
+      "shared": 1
+    }
+  },
+  "above_median_both": [
+    "Left Central Opercular Cortex",
+    "Left Cingulate Gyrus, anterior division",
+    "Left Cingulate Gyrus, posterior division",
+    "Left Cuneal Cortex",
+    "Left Frontal Medial Cortex",
+    "Left Frontal Orbital Cortex",
+    "Left Frontal Pole",
+    "Left Inferior Frontal Gyrus, pars opercularis",
+    "Left Inferior Frontal Gyrus, pars triangularis",
+    "Left Intracalcarine Cortex",
+    "Left Lateral Occipital Cortex, superior division",
+    "Left Left Caudate",
+    "Left Left Thalamus",
+    "Left Lingual Gyrus",
+    "Left Paracingulate Gyrus",
+    "Left Precuneous Cortex",
+    "Left Subcallosal Cortex",
+    "Left Supracalcarine Cortex",
+    "Right Central Opercular Cortex",
+    "Right Cingulate Gyrus, anterior division",
+    "Right Cingulate Gyrus, posterior division",
+    "Right Cuneal Cortex",
+    "Right Frontal Operculum Cortex",
+    "Right Inferior Frontal Gyrus, pars opercularis",
+    "Right Inferior Frontal Gyrus, pars triangularis",
+    "Right Insular Cortex",
+    "Right Intracalcarine Cortex",
+    "Right Lateral Occipital Cortex, superior division",
+    "Right Lingual Gyrus",
+    "Right Middle Frontal Gyrus",
+    "Right Paracingulate Gyrus",
+    "Right Parahippocampal Gyrus, posterior division",
+    "Right Precuneous Cortex",
+    "Right Right Accumbens",
+    "Right Right Hippocampus",
+    "Right Right Thalamus",
+    "Right Supracalcarine Cortex",
+    "Right Temporal Occipital Fusiform Cortex"
+  ],
+  "old_vs_new_cam": {
+    "spearman": 0.4045682850992586,
+    "top20_common": 5,
+    "shared": [
+      "Left Left Accumbens",
+      "Right Cuneal Cortex",
+      "Right Right Accumbens",
+      "Right Right Pallidum",
+      "Right Right Putamen"
+    ]
+  }
+}

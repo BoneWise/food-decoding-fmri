@@ -4,6 +4,19 @@ The repository contains compact reference results from the archived analysis run
 They can be inspected or plotted without the original beta images, feature matrices,
 CNN weights, FSL, or Connectome Workbench.
 
+**December 2026 update.** The reference bundle described below reproduces the
+October 2026 preprint (`paper/main.pdf`). Relative to the preprint, the December
+draft replaces the CNN columns of Table 1, adds zero-shot transfer to an
+independent dataset (OpenNeuro ds007693; first reported in the superseded
+November draft with the earlier CNN, now with the `05` CNN and an SVM trained at
+k = 6 added), and recomputes Figure 4 with the `05` CNN Layer-CAM and the
+participant-level SVM forward pattern. Those results are in
+`results/december_2026/` (mapping in its README); how they were produced is in
+`docs/december-2026-update.md`. The reference bundle is unchanged and still holds
+the SVM, granularity, GLM and searchlight results; its CNN, Layer-CAM and
+Figure 4C-D tables are those of the October preprint (earlier CNN and training-set
+forward pattern).
+
 ## Commands
 
 Run from the repository root after installing the project dependencies:

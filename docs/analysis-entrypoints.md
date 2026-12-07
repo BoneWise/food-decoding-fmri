@@ -235,6 +235,15 @@ are in `results/reference/paper_stats/`.
 Run them in this order; `s5` reads the `s4` output and `a21_haufe_by_k.py` reads
 the `s5` output.
 
+## December 2026 additions
+
+The `05` CNN (`src/foodpref/cnn_v2.py`, `configs/cnn_v2/`), its Table 1 statistics,
+zero-shot transfer to OpenNeuro ds007693 (`analyses/cnn05/`,
+`analyses/external_zero_shot/`), Layer-CAM of the `05` k = 6 model and the
+participant-level SVM forward pattern (`analyses/haufe_participant/`) are
+documented in `docs/december-2026-update.md`, with run order and environment
+variables. Their summary tables are in `results/december_2026/`.
+
 ## Figures
 
 Figure 2 and Figure 4C-D are drawn from the reference bundle. Figure 1 (design
@@ -249,6 +258,12 @@ make figures   # outputs/figures/fig_granularity.pdf, fig_agreement.pdf
 `analyses/figures/roi_categories.py <atlases> . <out_dir>` rebuilds
 `results/reference/figures/roi_top20_categories.*` (the ROI labels of Figure 4C)
 from `regions_match_k6.csv` and the Harvard-Oxford atlas.
+
+These Figure 4C-D commands draw the October 2026 preprint version (training-set
+forward pattern and the earlier CNN). The December Figure 4C-D table is
+`results/december_2026/agreement/regions_participant_x_05.csv`, built by
+`analyses/haufe_participant/prep_fig4cd_participant_05.py`; the plotting and
+surface rendering scripts of the December figures are not included.
 
 ## Checks performed during packaging
 
