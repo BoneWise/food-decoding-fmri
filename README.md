@@ -6,7 +6,7 @@ Code, compact result tables and manuscripts for
 
 > **Whole-Brain fMRI Decoding of Subjective Food Value: Cross-Participant Generalization and Spatial Attribution.** Preprint, 2026.
 
-- **Current results:** this README and `results/december_2026/` describe the December 2026 manuscript draft (not peer reviewed). The updated manuscript PDF will be added to `paper/`.
+- **Current results:** this README and `results/december_2026/` describe the December 2026 manuscript preprint ([December 2026](paper/preprint_2026-12.pdf), not peer reviewed).
 - **Original preprint:** [October 2026](paper/main.pdf). Its CNN results and its attribution findings are superseded by the December results.
 - The author draft of 15 November 2026 predates these results and has been removed from the current tree.
 
@@ -89,7 +89,7 @@ The ordered commands, environment variables and external software (SPM25, FSL, H
 
 | Directory | Contents |
 |---|---|
-| `paper/` | Manuscript PDF: October 2026 preprint (the December 2026 draft will be added) |
+| `paper/` | Manuscript PDFs: December 2026 preprint (`preprint_2026-12.pdf`, current) and October 2026 preprint (`main.pdf`) |
 | `src/foodpref/` | Data handling, CNNs (`cnn_v2.py` trains the final CNN), training, matched SVM, same-rating averaging |
 | `preprocessing/` | Single-trial (LSA) and session-wise beta estimation |
 | `analyses/` | Post-hoc analyses, manuscript statistics and data figures; December additions in `cnn05/`, `external_zero_shot/`, `haufe_participant/` |

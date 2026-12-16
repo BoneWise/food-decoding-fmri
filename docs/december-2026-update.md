@@ -1,6 +1,6 @@
 # December 2026 update: 05 CNN, zero-shot transfer and participant-level attribution
 
-The December 2026 manuscript draft (PDF to be added to `paper/`)
+The December 2026 manuscript draft (`paper/preprint_2026-12.pdf`)
 changes three analyses relative to the October 2026 preprint (`paper/main.pdf`,
 reference bundle `results/reference/`). The superseded November draft still used
 the earlier CNN and attribution analysis of the preprint.
