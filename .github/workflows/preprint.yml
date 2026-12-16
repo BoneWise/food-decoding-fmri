@@ -1,0 +1,59 @@
+name: Publish latest preprint
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'paper/preprint_*.pdf'
+      - '.github/workflows/preprint.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: latest-preprint
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: paper
+      - name: Publish the newest dated PDF at a stable URL
+        run: |
+          pdf=$(python3 - <<'PY'
+          from datetime import date
+          from pathlib import Path
+          import re
+
+          def version(path):
+              stamp = path.stem.removeprefix("preprint_")
+              return date.fromisoformat(stamp + ("-01" if len(stamp) == 7 else "")), len(stamp)
+
+          files = (p for p in Path("paper").glob("preprint_*.pdf")
+                   if re.fullmatch(r"preprint_\d{4}-\d{2}(-\d{2})?\.pdf", p.name))
+          latest = max(files, key=version)
+          with latest.open("rb") as f:
+              if latest.is_symlink() or f.read(5) != b"%PDF-":
+                  raise SystemExit(f"Invalid PDF: {latest}")
+          print(latest)
+          PY
+          )
+          echo "Publishing $pdf"
+          # Reuse the source blob on a separate branch, leaving main untouched.
+          blob=$(git rev-parse "HEAD:$pdf")
+          tree=$(printf '100644 blob %s\tmanuscript.pdf\n' "$blob" | git mktree)
+          parent=()
+          if git ls-remote --exit-code origin refs/heads/latest-preprint; then
+            git fetch --depth=1 origin refs/heads/latest-preprint
+            if [ "$tree" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
+              exit 0
+            fi
+            parent=(-p FETCH_HEAD)
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Publish $pdf from $(git rev-parse --short HEAD)")
+          git push origin "$commit:refs/heads/latest-preprint"

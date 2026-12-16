@@ -24,6 +24,8 @@
 
 /paper/*
 !/paper/main.pdf
+!/paper/preprint_[0-9][0-9][0-9][0-9]-[0-9][0-9].pdf
+!/paper/preprint_[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].pdf
 !/paper/whole_brain_food_value_draft_2026-12-01.pdf
 /preprocessing/*
 !/preprocessing/run_minimal_lsa.m
