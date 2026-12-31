@@ -4,9 +4,10 @@
 
 以下论文的代码、精简结果表与稿件：
 
-> **Whole-Brain fMRI Decoding of Subjective Food Value: Cross-Participant Generalization and Spatial Attribution.** Preprint, 2026.
+> **Whole-Brain fMRI Decoding of Subjective Food Value: Cross-Participant Generalization and Spatial Attribution.** 预印本，2027 年 1 月修订。
 
-- **当前结果：**本说明与 `results/december_2026/` 对应 2026 年 12 月预印本（[2026 年 12 月](paper/preprint_2026-12.pdf)，未经同行评审）。
+- **[最新预印本（2027 年 1 月）](paper/preprint_2027-01.pdf)**，未经同行评审。
+- 本说明与 `results/december_2026/` 对应 [2026 年 12 月版](paper/preprint_2026-12.pdf)。
 - **原始预印本：**[2026 年 10 月](paper/main.pdf)。其中的 CNN 结果与归因结论已被 12 月的结果取代。
 - 2026 年 11 月 15 日的作者稿早于这些结果，已从当前版本中移除。
 
@@ -89,7 +90,7 @@ make test
 
 | 目录 | 内容 |
 |---|---|
-| `paper/` | 稿件 PDF：2026 年 12 月预印本（`preprint_2026-12.pdf`，当前）与 2026 年 10 月预印本（`main.pdf`） |
+| `paper/` | 预印本 PDF（[2027 年 1 月](paper/preprint_2027-01.pdf)、[2026 年 12 月](paper/preprint_2026-12.pdf)、[2026 年 10 月](paper/main.pdf)） |
 | `src/foodpref/` | 数据处理、CNN（`cnn_v2.py` 训练最终 CNN）、训练、匹配 SVM、同评分平均 |
 | `preprocessing/` | 单试次（LSA）与按 session 的 β 估计 |
 | `analyses/` | 事后分析、稿件统计与数据图；12 月新增 `cnn05/`、`external_zero_shot/`、`haufe_participant/` |
